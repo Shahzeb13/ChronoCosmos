@@ -1,0 +1,74 @@
+.hero{
+    /* background-color: blue; */
+    padding: 15rem 12rem 15rem 12rem;
+    background-color: black;
+    /* position: relative; */
+    
+    
+}
+
+.hero_content{
+    background-color: black;
+    padding: 2rem 4rem 2rem 4rem;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap:1rem;
+box-shadow: 0 0 5px yellow, 0 0 15px orange, 0 0 25px gold;
+    /* background-image: url("Images/space.png"); */
+    /* /* justify-cpntent:center; */
+
+}
+
+.hero_content h1{
+    font-size: 3rem;
+    color:white
+}
+
+.hero_content p{
+    /* background-color: blue; */
+    /* width:40rem; */
+    color:white
+}
+
+.hero_buttons{
+      /* background-color: antiquewhite; */
+      display: flex;
+      gap:10px
+}
+.btn{
+    padding:0.7rem 1rem;
+    border-radius: 1rem;
+    border: none;
+
+}
+
+#history_btn{
+    background-color: gold;
+    color:black;
+    font-weight: bold;
+    /* border:none */
+}
+#cosmos_btn{
+    background-color: black;
+    color:white;
+    border:1px solid white
+}
+
+
+/* 
+Strict improvement list
+
+Replace fixed padding/widths with relative units.
+
+Make .hero_content semi-transparent or use backdrop blur to separate from background.
+
+Add hover effects on buttons.
+
+Use media queries to scale fonts, buttons, and text for smaller screens.
+
+Clean CSS: remove commented typos.
+
+Fix text typos in paragraph.
+
+Optionally, add background image behind hero content with position: absolute or background-image for visual depth. */
