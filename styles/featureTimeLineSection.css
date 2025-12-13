@@ -1,6 +1,7 @@
 .feature_timeline_section{
     background-color: black;
-    padding:2rem;
+    padding:2rem 2rem 10rem 2rem;
+    
     /* text-align: center; */
 }
 
@@ -33,8 +34,8 @@
     background-color: black;
     width:400px;
     padding: 1rem;
-    border:1px solid whitesmoke;
-    border-radius: 1rem;
+    border:1px solid white;
+    border-radius: 0.5rem;
 }
 
 /* .card img{
@@ -65,4 +66,58 @@
     color:rgb(203 213 225);
     font-size: 0.7rem;
     cursor:pointer
+}
+
+.Our_message_section{
+    background-color:black;
+    padding:3rem;
+    /* margin-top: 4rem; */
+    
+}
+
+.Our_msg_content{
+    display: flex;
+    gap:3rem;
+    padding: 0rem 4rem 0rem 4rem
+    /* background-color: blueviolet; */
+    /* padding:1rem */
+}
+
+
+.image_Section{
+    /* height:500px; */
+    /* flex:1; */
+    /* min-width: 500px; */
+    padding:1rem;
+    /* background-color: antiquewhite;  */
+    width: 600px;
+}
+
+.image_Section img{
+    width: 100%;
+    /* padding: 1rem; */
+}
+
+.mission_Text{
+/* background-color: greenyellow; */
+padding:2rem
+}
+
+.mission_Text h2{
+    color:white
+}
+.mission_Text p{
+   color:rgb(203 213 225);
+   /* color:white; */
+   font-size: 0.8rem;
+
+   
+}
+.AboutOurMissonbtn{
+    border:3px solid yellow;
+    color: yellow;
+    padding:1rem 1.5rem;
+    background-color: black;
+    border-radius: 3rem;
+    font-weight:  bolder;
 }
